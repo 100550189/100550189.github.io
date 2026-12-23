@@ -1,0 +1,19 @@
+{
+  "name": "Dino Dash · Carrera en el desierto",
+  "short_name": "Dino Dash",
+  "lang": "es",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffe6b5",
+  "theme_color": "#94d5dc",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20fill%3D%22%23ffca55%22%2F%3E%3Cpath%20fill%3D%22%23292b34%22%20d%3D%22M12%2055V21h6v-8h29v5h7v19H35v4h14v5H32v9%22%2F%3E%3Cpath%20fill%3D%22%23fff5da%22%20d%3D%22M28%2020h7v7h-7zM46%2026h4v4h-4z%22%2F%3E%3Cpath%20fill%3D%22%23ee5432%22%20d%3D%22M9%2042h24v7H9z%22%2F%3E%3C%2Fsvg%3E",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
